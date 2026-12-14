@@ -14,11 +14,11 @@ const siteUrl = 'https://aurora-coffee.vercel.app'
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: 'Aurora — Cinematic Coffee, Engineered',
+    default: 'Aurora: Cinematic Coffee, Engineered',
     template: '%s · Aurora Coffee',
   },
   description:
-    'Aurora is a premium specialty coffee house blending single-origin craft with an immersive, cinematic digital experience. Discover the ritual.',
+    'Aurora is a premium specialty coffee house blending single-origin craft with an immersive, cinematic digital experience. Taste the ritual.',
   keywords: [
     'specialty coffee',
     'premium coffee',
@@ -32,14 +32,14 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     url: siteUrl,
-    title: 'Aurora — Cinematic Coffee, Engineered',
+    title: 'Aurora: Cinematic Coffee, Engineered',
     description:
       'A premium specialty coffee house blending single-origin craft with an immersive, cinematic digital experience.',
     siteName: 'Aurora Coffee',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Aurora — Cinematic Coffee, Engineered',
+    title: 'Aurora: Cinematic Coffee, Engineered',
     description:
       'A premium specialty coffee house blending single-origin craft with an immersive, cinematic digital experience.',
   },

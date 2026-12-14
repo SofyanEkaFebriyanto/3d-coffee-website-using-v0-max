@@ -45,7 +45,7 @@ export default function CoffeeScene() {
           castShadow
           shadow-mapSize={[1024, 1024]}
         />
-        {/* Electric blue rim light — the signature accent */}
+        {/* Electric blue rim light: the signature accent */}
         <pointLight position={[-5, 1, -3]} intensity={90} color="#1a2ffb" />
         <pointLight position={[0, -3, 2]} intensity={20} color="#c2783f" />
 

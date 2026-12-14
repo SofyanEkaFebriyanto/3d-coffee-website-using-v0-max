@@ -1,7 +1,5 @@
 import { NAV_LINKS } from '@/lib/site-content'
 
-const SOCIALS = ['Instagram', 'X', 'LinkedIn'] as const
-
 export function SiteFooter() {
   return (
     <footer className="border-t border-border">
@@ -22,7 +20,7 @@ export function SiteFooter() {
           </div>
 
           <nav aria-label="Footer">
-            <h2 className="text-sm font-medium">Explore</h2>
+            <h2 className="text-sm font-medium">Site</h2>
             <ul className="mt-4 flex flex-col gap-3">
               {NAV_LINKS.map((l) => (
                 <li key={l.href}>
@@ -37,33 +35,10 @@ export function SiteFooter() {
             </ul>
           </nav>
 
-          <div>
-            <h2 className="text-sm font-medium">Connect</h2>
-            <ul className="mt-4 flex flex-col gap-3">
-              {SOCIALS.map((s) => (
-                <li key={s}>
-                  <a
-                    href="#"
-                    className="text-sm text-muted-foreground transition-colors hover:text-foreground"
-                  >
-                    {s}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </div>
         </div>
 
         <div className="mt-16 flex flex-col gap-4 border-t border-border pt-8 text-sm text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
           <p>&copy; {new Date().getFullYear()} Aurora Coffee. All rights reserved.</p>
-          <div className="flex gap-6">
-            <a href="#" className="transition-colors hover:text-foreground">
-              Privacy
-            </a>
-            <a href="#" className="transition-colors hover:text-foreground">
-              Terms
-            </a>
-          </div>
         </div>
       </div>
     </footer>

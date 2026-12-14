@@ -1,6 +1,5 @@
 'use client'
 
-import { ArrowUpRight } from 'lucide-react'
 import { ORIGINS } from '@/lib/site-content'
 import { Reveal, RevealGroup, RevealItem } from '@/components/ui/reveal'
 
@@ -36,10 +35,6 @@ export function OriginsSection() {
                   <span className="text-xs text-muted-foreground">
                     {o.altitude}
                   </span>
-                  <ArrowUpRight
-                    size={18}
-                    className="text-muted-foreground transition-colors group-hover:text-copper"
-                  />
                 </div>
                 <div>
                   <h3 className="text-2xl font-medium tracking-tight">

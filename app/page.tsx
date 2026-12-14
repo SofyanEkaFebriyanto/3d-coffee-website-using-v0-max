@@ -5,7 +5,6 @@ import { CraftSection } from '@/components/sections/craft-section'
 import { OriginsSection } from '@/components/sections/origins-section'
 import { RitualSection } from '@/components/sections/ritual-section'
 import { PricingSection } from '@/components/sections/pricing-section'
-import { TestimonialsSection } from '@/components/sections/testimonials-section'
 import { CtaSection } from '@/components/sections/cta-section'
 import { SiteFooter } from '@/components/sections/site-footer'
 
@@ -20,7 +19,6 @@ export default function Page() {
         <OriginsSection />
         <RitualSection />
         <PricingSection />
-        <TestimonialsSection />
         <CtaSection />
       </main>
       <SiteFooter />

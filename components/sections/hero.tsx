@@ -3,7 +3,7 @@
 import dynamic from 'next/dynamic'
 import Image from 'next/image'
 import { motion, useReducedMotion } from 'framer-motion'
-import { ArrowDown, ArrowUpRight } from 'lucide-react'
+import { ArrowDown } from 'lucide-react'
 import { HERO, STATS } from '@/lib/site-content'
 import { MagneticButton } from '@/components/ui/magnetic-button'
 import { useEnable3d } from '@/hooks/use-enable-3d'
@@ -96,7 +96,6 @@ export function Hero() {
           >
             <MagneticButton href={HERO.primaryCta.href} variant="primary">
               {HERO.primaryCta.label}
-              <ArrowUpRight size={16} />
             </MagneticButton>
             <MagneticButton href={HERO.secondaryCta.href} variant="ghost">
               {HERO.secondaryCta.label}

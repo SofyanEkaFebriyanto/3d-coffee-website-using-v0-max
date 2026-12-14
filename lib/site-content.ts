@@ -3,7 +3,6 @@ export const NAV_LINKS = [
   { label: 'Origins', href: '#origins' },
   { label: 'Ritual', href: '#ritual' },
   { label: 'Pricing', href: '#pricing' },
-  { label: 'Voices', href: '#voices' },
 ] as const
 
 export const HERO = {
@@ -25,7 +24,7 @@ export const STATS = [
 export const CRAFT = {
   eyebrow: 'The Craft',
   title: 'Obsessed with the half-degree that changes everything.',
-  body: 'We treat roasting like engineering. Airflow, charge temperature, and development time are tuned to the gram — so the sweetness in every origin arrives exactly where it should.',
+  body: 'We treat roasting like engineering. Airflow, charge temperature, and development time are tuned to the gram, so the sweetness in every origin arrives exactly where it should.',
   points: [
     {
       title: 'Precision roasting',
@@ -88,7 +87,7 @@ export const RITUAL = [
   {
     step: '04',
     title: 'Savor',
-    body: 'A cup that unfolds slowly — a moment designed to be remembered.',
+    body: 'A cup that unfolds slowly: a moment designed to be remembered.',
   },
 ]
 
@@ -120,7 +119,7 @@ export const PRICING = [
     name: 'Atelier',
     price: '120',
     cadence: 'per month',
-    description: 'For the devoted — rare micro-lots and private cuppings.',
+    description: 'For the devoted: rare micro-lots and private cuppings.',
     features: [
       'Rare micro-lot access',
       'Quarterly virtual cupping',
@@ -132,32 +131,10 @@ export const PRICING = [
   },
 ]
 
-export const TESTIMONIALS = [
-  {
-    quote:
-      'The most beautiful coffee experience I have ever had — online and in the cup. It feels like cinema.',
-    name: 'Daniel R.',
-    role: 'Product Designer',
-  },
-  {
-    quote:
-      'Aurora turned my morning into a ritual I actually look forward to. The clarity in every cup is unreal.',
-    name: 'Chika A.',
-    role: 'Creative Director',
-  },
-  {
-    quote:
-      'A brand that gets detail. Fast, gorgeous, and the coffee backs up every promise the site makes.',
-    name: 'Arjun M.',
-    role: 'Startup Founder',
-  },
-]
-
 export const MARQUEE = [
   'Single Origin',
   'Direct Trade',
   'Small Batch',
   'Slow Roasted',
-  'Carbon Neutral',
   'Specialty Grade',
 ]

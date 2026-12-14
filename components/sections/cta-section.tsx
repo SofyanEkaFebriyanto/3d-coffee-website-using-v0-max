@@ -2,7 +2,7 @@
 
 import { useState, type FormEvent } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
-import { ArrowUpRight, Check, Loader2 } from 'lucide-react'
+import { Check, Loader2 } from 'lucide-react'
 import { Reveal } from '@/components/ui/reveal'
 import { cn } from '@/lib/utils'
 
@@ -26,7 +26,7 @@ export function CtaSection() {
     }
     setError('')
     setStatus('loading')
-    // Simulated submission — wire to a real endpoint/database later.
+    // Simulated submission: wire to a real endpoint/database later.
     await new Promise((r) => setTimeout(r, 1100))
     setStatus('success')
     setEmail('')
@@ -94,8 +94,6 @@ export function CtaSection() {
                     <Loader2 size={16} className="animate-spin" />
                   )}
                   {status === 'success' && <Check size={16} />}
-                  {status === 'idle' && <ArrowUpRight size={16} />}
-                  {status === 'error' && <ArrowUpRight size={16} />}
                   {status === 'success' ? 'You are in' : 'Join the list'}
                 </button>
               </form>
@@ -125,7 +123,7 @@ export function CtaSection() {
                       exit={{ opacity: 0 }}
                       className="text-copper"
                     >
-                      Thanks — check your inbox for a welcome pour.
+                      Thanks, check your inbox for a welcome pour.
                     </motion.p>
                   )}
                 </AnimatePresence>
